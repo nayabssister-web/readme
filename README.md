@@ -1,75 +1,104 @@
 
-<h1 align="center">✨ Hey, I'm Insharah Nayab! 🖤</h1>
+<!-- 🌙 BLACK & GOLD PROFILE — INSHARAH NAYAB -->
 
-<h3 align="center">
-  👩🏻‍💻 Aspiring Developer | Creative Thinker | Future Software Engineer
-</h3>
+<div align="center">
 
-<p align="center">
-  🌙 Dream Big • Code Bigger • Never Stop Learning
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:704d00,100:d4af37&height=200&section=header&text=Insharah%20Nayab&fontSize=48&fontColor=FFD700&animation=fadeIn&fontAlignY=38&desc=Dream%20Big%20%7C%20Code%20Bigger&descAlignY=60&descSize=18" width="100%"/>
 
----
+<br/>
 
-### 🦋 About Me
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=23&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Insharah+Nayab+%F0%9F%96%A4;Welcome+to+my+coding+world+%E2%9C%A8;Learning+%7C+Building+%7C+Growing;Future+Software+Developer+%F0%9F%91%91" />
 
-- 💻 I'm passionate about programming and technology.
-- 🌱 Currently learning and improving my coding skills.
-- ✨ I love creating beautiful and useful projects.
-- 🎯 My goal is to become a skilled software developer.
-- 🖤 Believe in yourself and keep growing!
+<br/><br/>
 
----
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300"/>
 
-### 💻 My Tech Journey
+### 🖤 Welcome to my little coding universe!
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-</p>
+*Turning dreams into code, one project at a time.*
 
-*Add or remove technologies according to what you actually know.*
+</div>
 
 ---
 
-### 🌸 My Goals
+## 👑 About Me
 
-- [ ] Become a professional developer.
-- [ ] Build amazing projects.
+```yaml
+Name: Insharah Nayab
+Role: Aspiring Developer
+Passion: Coding & Technology
+Mindset: Never Stop Learning
+Dream: Become a Software Engineer
+```
+
+- 🌸 Exploring the world of programming.
+- 💻 Learning new technologies every day.
+- ✨ Creating projects with creativity and passion.
+- 🌱 Growing one line of code at a time.
+- 🖤 Believing that every expert was once a beginner.
+
+---
+
+## 💻 My Tech Universe
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark" />
+
+</div>
+
+---
+
+## 🚀 My GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&title_color=FFD700&icon_color=FFD700&text_color=FFFFFF&border_color=B8860B"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&title_color=FFD700&text_color=FFFFFF&border_color=B8860B"/>
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=black-ice&ring=FFD700&fire=FFD700&currStreakLabel=FFD700&border=B8860B"/>
+
+</div>
+
+---
+
+## 🌷 My Goals
+
+- [ ] Master programming fundamentals.
+- [ ] Build my first amazing website.
+- [ ] Create exciting coding projects.
 - [ ] Contribute to open source.
-- [ ] Learn new programming languages.
-- [ ] Never stop improving!
+- [ ] Become a professional developer.
 
 ---
 
-### 📊 GitHub Journey
+## 💌 Let's Connect
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
-</p>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-D4AF37?style=for-the-badge&logo=linkedin&logoColor=black"/>
+</a>
 
----
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-Follow-D4AF37?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
-### 💌 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-gold?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+</div>
 
 ---
 
-<h3 align="center">
-  👑 "Dream it. Learn it. Code it. Achieve it."
-</h3>
+<div align="center">
 
-<p align="center">
-  🖤 Thanks for visiting my little coding world! ✨
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=20&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&width=600&lines=Dream+Big+%F0%9F%91%91;Code+Bigger+%F0%9F%92%BB;Make+Your+Own+Magic+%E2%9C%A8" />
+
+<br/>
+
+### 🖤 Thanks for visiting my profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:704d00,100:d4af37&height=120&section=footer"/>
+
+</div>
